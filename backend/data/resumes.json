@@ -1,0 +1,376 @@
+[
+  {
+    "_id": "1782921941093fuohw8vsu",
+    "user": "1782921903108ql358ci5c",
+    "fileName": "Resume_Karan Kumar.pdf",
+    "filePath": "uploads/1782921903108ql358ci5c-1782921939997.pdf",
+    "extractedText": "\n\nKaran Kumar\n+ Hazaribagh# karankumar041103@gmail.com   8409726190ð linkedin.com/in/karan-kumar-7b39b5257\nProfessional Summary\nMotivated BE Computer Science student (6th Semester) at Visvesvaraya Technological University with strong\nfoundations  in  Java,  Python,  SQL,  and  Object-Oriented  Programming.   Experienced  in  developing  real-world\nprojects  including  Student,  Bank,  and  Railway  Management  Systems  using  MySQL  and  web  technologies.\nDemonstrates strong problem-solving skills, ability to work in team environments, and a keen interest in software\ndevelopment and system design.\nEducation\nVisvesvaraya Technological University\nBachelor of Engineering (Computer Science), 6th Semester\n2023 – 2027 (Expected)\n◦  CGPA: 8.2/10.0 (till 5th Semester)\n◦ Coursework:  Data Structures & Algorithms, Object-Oriented Programming, Database Management Sys-\ntems, Operating Systems, Computer Networks\nAngels High School, Hazaribagh\nIntermediate (12th Grade)\n2022\n◦  Percentage:  73%\nVivekananda Central School, Hazaribagh\nMatriculation (10th Grade)\n2020\n◦  Percentage:  84%\nProjects\nStudent Management System\n◦  Developed a full-stack web application to manage students, courses, attendance, and grades with role-based\naccess control.\n◦  Built RESTful APIs using Node.js and Express.js and integrated them with a responsive React.js frontend.\n◦  Implemented secure authentication and structured database design using PostgreSQL.\n◦  Improved data handling efficiency and ensured scalable architecture for academic management workflows.\n◦ Tech Stack:  React.js, Node.js, Express.js, PostgreSQL\nLibrary Management System\n◦  Developed a full-stack web application to manage books, members, and borrowing transactions with real-\ntime availability tracking.\n◦  Designed  RESTful  APIs  and  implemented  features  like  book  search,  filtering,  member  registration,  and\nborrow/return system.\n◦  Implemented due date validation and data consistency using structured database operations.\n◦  Built user-friendly interface with efficient data flow between frontend and backend.\n◦ Tech Stack:  Node.js, Express.js, JavaScript, HTML, CSS, SQLite\nCompiler Construction\n◦  Developed a complete compiler for the ERPLAG language, converting high-level code into 32-bit assembly\nexecutable via NASM.\n◦  Implemented lexical analysis and syntax parsing to tokenize input and validate programs using context-free\ngrammar.\n◦  Built Abstract Syntax Trees (AST) and designed symbol tables for scope management, type checking, and\nmemory handling.\n◦  Performed semantic analysis to detect logical and type-related errors during compilation.\nKaran Kumar - Page 1 of 2\n\n◦ Tech Stack:  C/C++, Data Structures, Compiler Design, NASM\nSkills\n◦ Languages:  Java, Python, C, SQL\n◦ Frontend:  HTML, CSS, JavaScript, React.js\n◦ Backend:  Node.js, Express.js, REST API Development\n◦ Database:  PostgreSQL, MySQL, SQLite (Joins, Indexing, Query Optimization)\n◦ Tools:  Git, GitHub, Postman\n◦ Core Concepts:  Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Sys-\ntems, Computer Networks\nCertifications\n◦  NPTEL Certification in Compiler Design\n◦  NPTEL Certification in Machine Learning\nAdditional Skills\n◦  Problem Solving and Analytical Thinking\n◦  Team Collaboration and Communication\n◦  Adaptability and Time Management\nKaran Kumar - Page 2 of 2",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Node.js",
+        "category": "Backend",
+        "proficiency": "beginner"
+      },
+      {
+        "name": "HTML/CSS",
+        "category": "Frontend",
+        "proficiency": "advanced"
+      },
+      {
+        "name": "Git",
+        "category": "Tool",
+        "proficiency": "intermediate"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology",
+        "institution": "University",
+        "year": "2023",
+        "field": "Computer Science"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Junior Developer",
+        "company": "Tech Corp",
+        "duration": "1 year",
+        "description": "Worked on web applications"
+      }
+    ],
+    "projects": [
+      {
+        "name": "Portfolio Website",
+        "description": "Personal portfolio built with React",
+        "technologies": [
+          "React",
+          "CSS",
+          "JavaScript"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Web Development Bootcamp",
+        "issuer": "Online Platform",
+        "date": "2022"
+      }
+    ],
+    "createdAt": "2026-07-01T16:05:41.093Z"
+  },
+  {
+    "_id": "1782922241767yd10wy7vk",
+    "user": "1782921903108ql358ci5c",
+    "fileName": "KaranKumar_Resume.pdf",
+    "filePath": "uploads/1782921903108ql358ci5c-1782922240686.pdf",
+    "extractedText": "\n\nKaran Kumar\n+ Hazaribagh# karankumar041103@gmail.com   8409726190ð linkedin.com/in/karan-kumar-7b39b5257\nProfessional Summary\nMotivated BE Computer Science student (6th Semester) at Visvesvaraya Technological University with strong\nfoundations  in  Java,  Python,  SQL,  and  Object-Oriented  Programming.   Experienced  in  developing  real-world\nprojects  including  Student,  Bank,  and  Railway  Management  Systems  using  MySQL  and  web  technologies.\nDemonstrates strong problem-solving skills, ability to work in team environments, and a keen interest in software\ndevelopment and system design.\nEducation\nVisvesvaraya Technological University\nBachelor of Engineering (Computer Science), 6th Semester\n2023 – 2027 (Expected)\n◦  CGPA: 8.2/10.0 (till 5th Semester)\n◦ Coursework:  Data Structures & Algorithms, Object-Oriented Programming, Database Management Sys-\ntems, Operating Systems, Computer Networks\nAngels High School, Hazaribagh\nIntermediate (12th Grade)\n2022\n◦  Percentage:  73%\nVivekananda Central School, Hazaribagh\nMatriculation (10th Grade)\n2020\n◦  Percentage:  84%\nProjects\nStudent Management System\n◦  Developed a full-stack web application to manage students, courses, attendance, and grades with role-based\naccess control.\n◦  Built RESTful APIs using Node.js and Express.js and integrated them with a responsive React.js frontend.\n◦  Implemented secure authentication and structured database design using PostgreSQL.\n◦  Improved data handling efficiency and ensured scalable architecture for academic management workflows.\nLibrary Management System\n◦  Developed a full-stack web application to manage books, members, and borrowing transactions with real-\ntime availability tracking.\n◦  Designed  RESTful  APIs  and  implemented  features  like  book  search,  filtering,  member  registration,  and\nborrow/return system.\n◦  Implemented due date validation and data consistency using structured database operations.\n◦  Built user-friendly interface with efficient data flow between frontend and backend.\nCompiler Construction\n◦  Developed a complete compiler for the ERPLAG language, converting high-level code into 32-bit assembly\nexecutable via NASM.\n◦  Implemented lexical analysis and syntax parsing to tokenize input and validate programs using context-free\ngrammar.\n◦  Built Abstract Syntax Trees (AST) and designed symbol tables for scope management, type checking, and\nmemory handling.\n◦  Performed semantic analysis to detect logical and type-related errors during compilation.\nKaran Kumar - Page 1 of 2\n\nSkills\n◦ Languages:  Java, SQL\n◦ Frontend:  HTML, CSS\n◦ Core Concepts:  Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Sys-\ntems\nAdditional Skills\n◦  Problem Solving and Analytical Thinking\n◦  Team Collaboration and Communication\n◦  Adaptability and Time Management\nKaran Kumar - Page 2 of 2",
+    "skills": [
+      {
+        "name": "Java",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Python",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "C",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "SQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React.js",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Node.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "MySQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "HTML",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "CSS",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      }
+    ],
+    "education": [
+      {
+        "degree": "BE",
+        "institution": "University with strong",
+        "year": "2023 – 2027",
+        "field": "Computer Science"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Academic Project",
+        "description": "Various academic projects",
+        "technologies": [
+          "Programming"
+        ]
+      }
+    ],
+    "certifications": [],
+    "createdAt": "2026-07-01T16:10:41.767Z"
+  },
+  {
+    "_id": "1782922354421b2f22w9ro",
+    "user": "1782921903108ql358ci5c",
+    "fileName": "KaranKumar_Resume.pdf",
+    "filePath": "uploads/1782921903108ql358ci5c-1782922353092.pdf",
+    "extractedText": "\n\nKaran Kumar\n+ Hazaribagh# karankumar041103@gmail.com   8409726190ð linkedin.com/in/karan-kumar-7b39b5257\nProfessional Summary\nMotivated BE Computer Science student (6th Semester) at Visvesvaraya Technological University with strong\nfoundations  in  Java,  Python,  SQL,  and  Object-Oriented  Programming.   Experienced  in  developing  real-world\nprojects  including  Student,  Bank,  and  Railway  Management  Systems  using  MySQL  and  web  technologies.\nDemonstrates strong problem-solving skills, ability to work in team environments, and a keen interest in software\ndevelopment and system design.\nEducation\nVisvesvaraya Technological University\nBachelor of Engineering (Computer Science), 6th Semester\n2023 – 2027 (Expected)\n◦  CGPA: 8.2/10.0 (till 5th Semester)\n◦ Coursework:  Data Structures & Algorithms, Object-Oriented Programming, Database Management Sys-\ntems, Operating Systems, Computer Networks\nAngels High School, Hazaribagh\nIntermediate (12th Grade)\n2022\n◦  Percentage:  73%\nVivekananda Central School, Hazaribagh\nMatriculation (10th Grade)\n2020\n◦  Percentage:  84%\nProjects\nStudent Management System\n◦  Developed a full-stack web application to manage students, courses, attendance, and grades with role-based\naccess control.\n◦  Built RESTful APIs using Node.js and Express.js and integrated them with a responsive React.js frontend.\n◦  Implemented secure authentication and structured database design using PostgreSQL.\n◦  Improved data handling efficiency and ensured scalable architecture for academic management workflows.\nLibrary Management System\n◦  Developed a full-stack web application to manage books, members, and borrowing transactions with real-\ntime availability tracking.\n◦  Designed  RESTful  APIs  and  implemented  features  like  book  search,  filtering,  member  registration,  and\nborrow/return system.\n◦  Implemented due date validation and data consistency using structured database operations.\n◦  Built user-friendly interface with efficient data flow between frontend and backend.\nCompiler Construction\n◦  Developed a complete compiler for the ERPLAG language, converting high-level code into 32-bit assembly\nexecutable via NASM.\n◦  Implemented lexical analysis and syntax parsing to tokenize input and validate programs using context-free\ngrammar.\n◦  Built Abstract Syntax Trees (AST) and designed symbol tables for scope management, type checking, and\nmemory handling.\n◦  Performed semantic analysis to detect logical and type-related errors during compilation.\nKaran Kumar - Page 1 of 2\n\nSkills\n◦ Languages:  Java, SQL\n◦ Frontend:  HTML, CSS\n◦ Core Concepts:  Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Sys-\ntems\nAdditional Skills\n◦  Problem Solving and Analytical Thinking\n◦  Team Collaboration and Communication\n◦  Adaptability and Time Management\nKaran Kumar - Page 2 of 2",
+    "skills": [
+      {
+        "name": "Java",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Python",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "C",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "SQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React.js",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Node.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "MySQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "HTML",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "CSS",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      }
+    ],
+    "education": [
+      {
+        "degree": "BE",
+        "institution": "University with strong",
+        "year": "2023 – 2027",
+        "field": "Computer Science"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Railway  Management  System",
+        "description": "CGPA: 8.2/10.0 (till 5th Semester)",
+        "technologies": [
+          "C",
+          "SQL",
+          "MySQL"
+        ]
+      }
+    ],
+    "certifications": [],
+    "createdAt": "2026-07-01T16:12:34.421Z"
+  },
+  {
+    "_id": "1782925084338dog9wpbry",
+    "user": "1782924204623i2k3pdh0b",
+    "fileName": "KaranKumar_Resume.pdf",
+    "filePath": "uploads/1782924204623i2k3pdh0b-1782925083262.pdf",
+    "extractedText": "\n\nKaran Kumar\n+ Hazaribagh# karankumar041103@gmail.com   8409726190ð linkedin.com/in/karan-kumar-7b39b5257\nProfessional Summary\nMotivated BE Computer Science student (6th Semester) at Visvesvaraya Technological University with strong\nfoundations  in  Java,  Python,  SQL,  and  Object-Oriented  Programming.   Experienced  in  developing  real-world\nprojects  including  Student,  Bank,  and  Railway  Management  Systems  using  MySQL  and  web  technologies.\nDemonstrates strong problem-solving skills, ability to work in team environments, and a keen interest in software\ndevelopment and system design.\nEducation\nVisvesvaraya Technological University\nBachelor of Engineering (Computer Science), 6th Semester\n2023 – 2027 (Expected)\n◦  CGPA: 8.2/10.0 (till 5th Semester)\n◦ Coursework:  Data Structures & Algorithms, Object-Oriented Programming, Database Management Sys-\ntems, Operating Systems, Computer Networks\nAngels High School, Hazaribagh\nIntermediate (12th Grade)\n2022\n◦  Percentage:  73%\nVivekananda Central School, Hazaribagh\nMatriculation (10th Grade)\n2020\n◦  Percentage:  84%\nProjects\nStudent Management System\n◦  Developed a full-stack web application to manage students, courses, attendance, and grades with role-based\naccess control.\n◦  Built RESTful APIs using Node.js and Express.js and integrated them with a responsive React.js frontend.\n◦  Implemented secure authentication and structured database design using PostgreSQL.\n◦  Improved data handling efficiency and ensured scalable architecture for academic management workflows.\nLibrary Management System\n◦  Developed a full-stack web application to manage books, members, and borrowing transactions with real-\ntime availability tracking.\n◦  Designed  RESTful  APIs  and  implemented  features  like  book  search,  filtering,  member  registration,  and\nborrow/return system.\n◦  Implemented due date validation and data consistency using structured database operations.\n◦  Built user-friendly interface with efficient data flow between frontend and backend.\nCompiler Construction\n◦  Developed a complete compiler for the ERPLAG language, converting high-level code into 32-bit assembly\nexecutable via NASM.\n◦  Implemented lexical analysis and syntax parsing to tokenize input and validate programs using context-free\ngrammar.\n◦  Built Abstract Syntax Trees (AST) and designed symbol tables for scope management, type checking, and\nmemory handling.\n◦  Performed semantic analysis to detect logical and type-related errors during compilation.\nKaran Kumar - Page 1 of 2\n\nSkills\n◦ Languages:  Java, SQL\n◦ Frontend:  HTML, CSS\n◦ Core Concepts:  Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Sys-\ntems\nAdditional Skills\n◦  Problem Solving and Analytical Thinking\n◦  Team Collaboration and Communication\n◦  Adaptability and Time Management\nKaran Kumar - Page 2 of 2",
+    "skills": [
+      {
+        "name": "Java",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Python",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "C",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "SQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React.js",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Node.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "Express.js",
+        "category": "Backend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "MySQL",
+        "category": "Database",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "HTML",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "CSS",
+        "category": "Frontend",
+        "proficiency": "intermediate"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering",
+        "institution": "Visvesvaraya Technological University",
+        "year": "2023 – 2027",
+        "field": "Computer Science"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "Student Management System",
+        "description": "Built RESTful APIs using Node.js and Express.js and integrated them with a responsive React.js frontend.",
+        "technologies": [
+          "C",
+          "React",
+          "React.js",
+          "Node.js",
+          "Express",
+          "Express.js",
+          "SQL",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "name": "Library Management System",
+        "description": "Designed  RESTful  APIs  and  implemented  features  like  book  search,  filtering,  member  registration,  and",
+        "technologies": [
+          "C"
+        ]
+      },
+      {
+        "name": "Compiler Construction",
+        "description": "Implemented lexical analysis and syntax parsing to tokenize input and validate programs using context-free",
+        "technologies": [
+          "C"
+        ]
+      }
+    ],
+    "certifications": [],
+    "createdAt": "2026-07-01T16:58:04.338Z"
+  }
+]

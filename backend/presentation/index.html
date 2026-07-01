@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillGap AI - Presentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            overflow: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: moveGradient 10s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes moveGradient {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(20px, 20px) scale(1.1); }
+        }
+
+        .presentation {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px;
+            text-align: center;
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        .slide.active {
+            display: flex;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .slide > * {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        h1 {
+            animation: fadeIn 0.8s ease-out, pulse 2s ease-in-out infinite;
+        }
+
+        .controls {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            z-index: 100;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid white;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        .slide-number {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            color: white;
+            font-size: 18px;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        h1 {
+            font-size: 72px;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            font-size: 48px;
+            color: white;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        h3 {
+            font-size: 32px;
+            color: white;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 24px;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+            max-width: 900px;
+        }
+
+        .subtitle {
+            font-size: 36px;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 28px;
+            color: rgba(255, 255, 255, 0.8);
+            font-style: italic;
+        }
+
+        .screenshot {
+            max-width: 90%;
+            max-height: 500px;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            margin: 20px auto;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .tech-item {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .tech-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.25);
+            border-color: rgba(255, 255, 255, 0.4);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation">
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <h1>SkillGap AI</h1>
+            <p class="subtitle">AI-Powered Career Growth Platform</p>
+            <p class="tagline">"Bridge Your Skill Gap with Personalized Learning Roadmaps"</p>
+        </div>
+
+        <!-- Slide 2: Problem Statement -->
+        <div class="slide">
+            <h2>The Problem</h2>
+            <div style="text-align: left; max-width: 800px;">
+                <p style="margin-bottom: 25px;">❌ Students struggle to identify skill gaps for their dream jobs</p>
+                <p style="margin-bottom: 25px;">❌ No clear roadmap from current skills to target career goals</p>
+                <p style="margin-bottom: 25px;">❌ Difficulty in finding personalized learning resources</p>
+                <p style="margin-bottom: 25px;">❌ Time-consuming manual career planning process</p>
+            </div>
+        </div>
+
+        <!-- Slide 3: Our Solution -->
+        <div class="slide">
+            <h2>Our Solution</h2>
+            <div style="text-align: left; max-width: 850px;">
+                <p style="margin-bottom: 25px;">✅ AI-powered resume analysis and skill extraction</p>
+                <p style="margin-bottom: 25px;">✅ Automated skill gap identification</p>
+                <p style="margin-bottom: 25px;">✅ Personalized learning roadmaps tailored to dream jobs</p>
+                <p style="margin-bottom: 25px;">✅ Phase-by-phase career progression plans</p>
+                <p style="margin-bottom: 25px;">✅ 100% free and works offline</p>
+            </div>
+        </div>
+
+        <!-- Slide 4: Key Features -->
+        <div class="slide">
+            <h2>Key Features</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 1000px; text-align: left;">
+                <div>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">📄 Smart Resume Parser</h3>
+                    <p style="font-size: 18px;">Extracts skills, education, projects from PDF/DOCX</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">🧠 AI Skill Analysis</h3>
+                    <p style="font-size: 18px;">Identifies gaps between current and target skills</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">🗺️ Learning Roadmap</h3>
+                    <p style="font-size: 18px;">Creates customized phase-by-phase plans</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 24px; margin-bottom: 10px;">💬 AI Career Coach</h3>
+                    <p style="font-size: 18px;">Interactive chat for career guidance</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: How It Works -->
+        <div class="slide">
+            <h2>How It Works</h2>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; max-width: 1100px;">
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <h3 style="font-size: 48px; margin-bottom: 10px;">1</h3>
+                    <h3 style="font-size: 22px; margin-bottom: 10px;">Sign Up</h3>
+                    <p style="font-size: 16px;">Create free account in seconds</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <h3 style="font-size: 48px; margin-bottom: 10px;">2</h3>
+                    <h3 style="font-size: 22px; margin-bottom: 10px;">Upload Resume</h3>
+                    <p style="font-size: 16px;">Upload PDF or DOCX file</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <h3 style="font-size: 48px; margin-bottom: 10px;">3</h3>
+                    <h3 style="font-size: 22px; margin-bottom: 10px;">Set Goals</h3>
+                    <p style="font-size: 16px;">Enter dream company & role</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px; backdrop-filter: blur(10px);">
+                    <h3 style="font-size: 48px; margin-bottom: 10px;">4</h3>
+                    <h3 style="font-size: 22px; margin-bottom: 10px;">Learn & Grow</h3>
+                    <p style="font-size: 16px;">Follow personalized roadmap</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Tech Stack -->
+        <div class="slide">
+            <h2>Tech Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">⚛️ Frontend</h3>
+                    <p style="font-size: 16px;">React.js, Tailwind CSS, Vite</p>
+                </div>
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">🖥️ Backend</h3>
+                    <p style="font-size: 16px;">Node.js, Express.js</p>
+                </div>
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">🔐 Auth</h3>
+                    <p style="font-size: 16px;">JWT, Bcrypt</p>
+                </div>
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">💾 Database</h3>
+                    <p style="font-size: 16px;">File-based JSON</p>
+                </div>
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">🤖 AI</h3>
+                    <p style="font-size: 16px;">Mock AI (No API keys)</p>
+                </div>
+                <div class="tech-item">
+                    <h3 style="font-size: 20px; margin-bottom: 8px;">📄 Parser</h3>
+                    <p style="font-size: 16px;">PDF-parse, Mammoth</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Benefits & Impact -->
+        <div class="slide">
+            <h2>Benefits & Impact</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; max-width: 1000px; text-align: left;">
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+                    <h3 style="font-size: 22px; margin-bottom: 12px;">⏱️ Time Saving</h3>
+                    <p style="font-size: 18px;">Saves hours of manual career planning</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+                    <h3 style="font-size: 22px; margin-bottom: 12px;">📊 Data-Driven</h3>
+                    <p style="font-size: 18px;">Provides data-driven skill recommendations</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+                    <h3 style="font-size: 22px; margin-bottom: 12px;">🎯 Actionable</h3>
+                    <p style="font-size: 18px;">Creates actionable, time-bound learning plans</p>
+                </div>
+                <div style="background: rgba(255,255,255,0.1); padding: 25px; border-radius: 15px;">
+                    <h3 style="font-size: 22px; margin-bottom: 12px;">💰 Free</h3>
+                    <p style="font-size: 18px;">Completely free with no hidden costs</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Thank You -->
+        <div class="slide">
+            <h1 style="font-size: 64px;">Thank You! 🚀</h1>
+            <p class="subtitle" style="margin-top: 30px;">SkillGap AI</p>
+            <p class="tagline">"Transform Your Career Dreams Into Reality"</p>
+            <div style="margin-top: 50px; background: rgba(255,255,255,0.15); padding: 30px; border-radius: 20px; backdrop-filter: blur(10px); max-width: 600px;">
+                <p style="font-size: 20px; margin-bottom: 15px;">🌐 Visit: localhost:5173</p>
+                <p style="font-size: 20px;">💡 Start Your Journey Today!</p>
+            </div>
+        </div>
+
+        <div class="slide-number">Slide <span id="current">1</span> / <span id="total">8</span></div>
+
+        <div class="controls">
+            <button class="btn" onclick="prevSlide()">← Previous</button>
+            <button class="btn" onclick="nextSlide()">Next →</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        document.getElementById('total').textContent = totalSlides;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            document.getElementById('current').textContent = currentSlide + 1;
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') nextSlide();
+            if (e.key === 'ArrowLeft') prevSlide();
+        });
+    </script>
+</body>
+</html>

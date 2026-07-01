@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "1782921903108ql358ci5c",
+    "name": "karan",
+    "email": "karan@gmail.com",
+    "password": "$2a$10$m4tAt8HdIjCNlDb3w7nCAOQgBkSnwgECn048EA0WsGxEb8HCl5se2",
+    "profilePicture": "",
+    "dreamCompany": "",
+    "dreamRole": "",
+    "experienceLevel": "beginner",
+    "targetTimeframe": "6months",
+    "createdAt": "2026-07-01T16:05:03.169Z",
+    "updatedAt": "2026-07-01T16:05:03.169Z"
+  },
+  {
+    "_id": "1782924204623i2k3pdh0b",
+    "name": "Karan",
+    "email": "karan12@gmail.com",
+    "password": "$2a$10$FHbOmG6PHuKMHz2JXhmjpecG5FCHX/GVgJeYZHK.GLdoLUedEzI5C",
+    "profilePicture": "",
+    "dreamCompany": "",
+    "dreamRole": "",
+    "experienceLevel": "beginner",
+    "targetTimeframe": "6months",
+    "createdAt": "2026-07-01T16:43:24.687Z",
+    "updatedAt": "2026-07-01T16:43:24.687Z"
+  }
+]

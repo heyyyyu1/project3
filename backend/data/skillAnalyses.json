@@ -1,0 +1,206 @@
+[
+  {
+    "_id": "17829246335095l2i7hvks",
+    "user": "1782924204623i2k3pdh0b",
+    "resume": "1782924213301pae7qeow5",
+    "dreamCompany": "google",
+    "dreamRole": "frontend",
+    "experienceLevel": "intermediate",
+    "targetTimeframe": "6months",
+    "matchScore": 65,
+    "currentSkills": [
+      {
+        "name": "JavaScript",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "HTML/CSS",
+        "category": "Frontend",
+        "proficiency": "advanced"
+      }
+    ],
+    "missingSkills": [
+      {
+        "name": "TypeScript",
+        "category": "Programming",
+        "priority": "high",
+        "estimatedLearningTime": "2 months",
+        "importance": "Essential for modern development at google"
+      },
+      {
+        "name": "Next.js",
+        "category": "Framework",
+        "priority": "high",
+        "estimatedLearningTime": "1 month",
+        "importance": "Required for frontend positions"
+      },
+      {
+        "name": "GraphQL",
+        "category": "API",
+        "priority": "medium",
+        "estimatedLearningTime": "3 weeks",
+        "importance": "Commonly used in modern applications"
+      },
+      {
+        "name": "Testing (Jest)",
+        "category": "Testing",
+        "priority": "high",
+        "estimatedLearningTime": "2 weeks",
+        "importance": "Critical for production code"
+      },
+      {
+        "name": "Docker",
+        "category": "DevOps",
+        "priority": "medium",
+        "estimatedLearningTime": "1 month",
+        "importance": "Important for deployment"
+      }
+    ],
+    "requiredSkills": [
+      {
+        "name": "TypeScript",
+        "category": "Programming",
+        "description": "Strongly typed JavaScript"
+      },
+      {
+        "name": "React/Next.js",
+        "category": "Framework",
+        "description": "Modern frontend frameworks"
+      },
+      {
+        "name": "REST APIs",
+        "category": "Backend",
+        "description": "API development"
+      }
+    ],
+    "recommendedTechnologies": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "GraphQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "strengthAreas": [
+      "Frontend Development",
+      "JavaScript Fundamentals",
+      "UI/UX Implementation"
+    ],
+    "improvementAreas": [
+      "Backend Development",
+      "System Design",
+      "Testing",
+      "DevOps",
+      "TypeScript"
+    ],
+    "createdAt": "2026-07-01T16:50:33.509Z"
+  },
+  {
+    "_id": "1782925169201kpeugsb7m",
+    "user": "1782924204623i2k3pdh0b",
+    "resume": "1782925084338dog9wpbry",
+    "dreamCompany": "microsoft",
+    "dreamRole": "backend",
+    "experienceLevel": "intermediate",
+    "targetTimeframe": "6months",
+    "matchScore": 65,
+    "currentSkills": [
+      {
+        "name": "JavaScript",
+        "category": "Programming",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "React",
+        "category": "Framework",
+        "proficiency": "intermediate"
+      },
+      {
+        "name": "HTML/CSS",
+        "category": "Frontend",
+        "proficiency": "advanced"
+      }
+    ],
+    "missingSkills": [
+      {
+        "name": "TypeScript",
+        "category": "Programming",
+        "priority": "high",
+        "estimatedLearningTime": "2 months",
+        "importance": "Essential for modern development at microsoft"
+      },
+      {
+        "name": "Next.js",
+        "category": "Framework",
+        "priority": "high",
+        "estimatedLearningTime": "1 month",
+        "importance": "Required for backend positions"
+      },
+      {
+        "name": "GraphQL",
+        "category": "API",
+        "priority": "medium",
+        "estimatedLearningTime": "3 weeks",
+        "importance": "Commonly used in modern applications"
+      },
+      {
+        "name": "Testing (Jest)",
+        "category": "Testing",
+        "priority": "high",
+        "estimatedLearningTime": "2 weeks",
+        "importance": "Critical for production code"
+      },
+      {
+        "name": "Docker",
+        "category": "DevOps",
+        "priority": "medium",
+        "estimatedLearningTime": "1 month",
+        "importance": "Important for deployment"
+      }
+    ],
+    "requiredSkills": [
+      {
+        "name": "TypeScript",
+        "category": "Programming",
+        "description": "Strongly typed JavaScript"
+      },
+      {
+        "name": "React/Next.js",
+        "category": "Framework",
+        "description": "Modern frontend frameworks"
+      },
+      {
+        "name": "REST APIs",
+        "category": "Backend",
+        "description": "API development"
+      }
+    ],
+    "recommendedTechnologies": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "GraphQL",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "strengthAreas": [
+      "Frontend Development",
+      "JavaScript Fundamentals",
+      "UI/UX Implementation"
+    ],
+    "improvementAreas": [
+      "Backend Development",
+      "System Design",
+      "Testing",
+      "DevOps",
+      "TypeScript"
+    ],
+    "createdAt": "2026-07-01T16:59:29.202Z"
+  }
+]
